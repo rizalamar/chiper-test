@@ -1,0 +1,8 @@
+encrypt
+curl -X POST http://localhost:8080/encrypt \
+>   -H "Content-Type: application/json" \
+>   -d '{"text":"Hello World","shift":3}'
+
+curl -X POST http://localhost:8080/decrypt \
+  -H "Content-Type: application/json" \
+  -d '{"encrypted":"Khoor Zruog","shift":3}'
